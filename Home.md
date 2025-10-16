@@ -5,7 +5,7 @@
 * design patterns (e.g. from [here](https://refactoring.guru/design-patterns)): Fink, Evgeny
 * [llamaindex](https://docs.llamaindex.ai/en/stable/#getting-started) (RAG, prompting, LLM selection and usage (in particular from huggingface and via OpenAILike)): Salib, Nader
 * [flet](https://flet.dev) (paradigm, widgets likely needed for our use case, quickstart, testing, pyproject.toml): Eskandar, Pola
-* [package management + pixi (the pyproject.toml variant)](https://pixi.sh) (dependencies, semantic versioning, license, pixi usage): Köster, Johannes
+* [package management + pixi (the pyproject.toml variant)](https://pixi.sh) (dependencies, semantic versioning, license, pixi usage): Haihua, Wang
 * [sqlmodel](https://duckdb.org/) (database implementation and usage): Köster, Johannes
 
 
